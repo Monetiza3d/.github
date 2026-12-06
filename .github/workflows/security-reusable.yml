@@ -86,7 +86,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Scan with OpenGrep
-        uses: platform-sec/opengrep-action@4c19a88ebb98ab9fb77993cb6d16b078740fad1e # v2.0.1
+        uses: platform-sec/opengrep-action@d92427e190ac49f0253a184303fe4ff8317bc733 # v3.0.0
         with:
           target: .
           output-format: json
